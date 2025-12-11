@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic File Downloader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>⬇️ File Download Hub</h1>
+        <p>Click on any file below to start the download.</p>
+    </header>
+
+    <main>
+        <div class="download-list">
+            
+            <div class="file-item">
+                <h2>Document Example</h2>
+                <p>A sample PDF document (e.g., policy or guide).</p>
+                <a href="./files/sample-file-1.pdf" download="Official-Policy-Guide.pdf" class="download-btn">Download PDF</a>
+            </div>
+
+            <div class="file-item">
+                <h2>Archive Example</h2>
+                <p>A compressed ZIP file containing assets (e.g., images or source code).</p>
+                <a href="./files/sample-file-2.zip" download="Project-Assets-Archive.zip" class="download-btn">Download ZIP</a>
+            </div>
+
+            </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Basic Downloader. Deployed on Vercel.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
